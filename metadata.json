@@ -1,0 +1,8 @@
+{
+  "name": "MoneyFlow",
+  "description": "A premium personal finance and money management application with a fintech design system.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

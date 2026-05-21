@@ -1,0 +1,105 @@
+@import "tailwindcss";
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap');
+
+@theme {
+  --color-primary: #3ECF8E;
+  --color-primary-dark: #2BA671;
+  --color-dark-bg: #111827;
+  --color-light-bg: #F8FAFC;
+  --color-accent: #3B82F6;
+  --color-warning: #F59E0B;
+  --color-expense: #EF4444;
+
+  --font-sans: "Inter", "Helvetica Neue", Arial, sans-serif;
+  --font-display: "Inter", "Helvetica Neue", Arial, sans-serif;
+}
+
+/* Base styles for dark mode */
+html.dark {
+  background-color: var(--color-dark-bg);
+  color: #F8FAFC;
+}
+html {
+  background-color: #E2E8F0; /* Outer background for desktop frame */
+  color: #111827;
+}
+
+body {
+  margin: 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  font-family: 'Inter', 'Helvetica Neue', Arial, sans-serif;
+}
+
+.glass {
+  background: rgba(255, 255, 255, 0.7);
+  backdrop-filter: blur(10px);
+  border: 1px solid rgba(255, 255, 255, 0.3);
+}
+
+.dark .glass {
+  background: rgba(31, 41, 55, 0.7);
+  border: 1px solid rgba(55, 65, 81, 0.3);
+}
+
+.card {
+  background: #FFFFFF;
+  border-radius: 24px;
+  box-shadow: 0 10px 25px -5px rgba(0, 0, 0, 0.05);
+  border: 1px solid rgba(226, 232, 240, 0.8);
+}
+
+.dark .card {
+  background: #1F2937;
+  border: 1px solid rgba(55, 65, 81, 0.8);
+  box-shadow: 0 10px 25px -5px rgba(0, 0, 0, 0.2);
+}
+
+.balance-card {
+  background: linear-gradient(135deg, #3ECF8E 0%, #2BA671 100%);
+  border-radius: 24px;
+  box-shadow: 0 20px 25px -5px rgba(62, 207, 142, 0.2);
+  color: white;
+}
+
+/* iPhone style frame */
+#root {
+  width: 100%;
+  height: 100dvh;
+  position: relative;
+  overflow: hidden;
+  background-color: var(--color-light-bg);
+  display: flex;
+  flex-direction: column;
+}
+
+.dark #root {
+  background-color: var(--color-dark-bg);
+}
+
+@media (min-width: 640px) {
+  #root {
+    width: 400px;
+    height: 850px;
+    max-height: 95vh;
+    border-radius: 40px;
+    box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.25);
+    border: 8px solid #000;
+  }
+  
+  .dark #root {
+    border-color: #374151;
+  }
+}
+
+/* Hide scrollbar but keep functionality */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
